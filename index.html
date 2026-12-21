@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Pricing Plans</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>Choose Your Plan</h1>
+            <p>Find the perfect plan for your needs.</p>
+        </header>
+
+        <div class="toggle">
+            <button id="monthly" class="active"
+                    aria-pressed="true">Monthly</button>
+            <button id="yearly"
+                    aria-pressed="false">Yearly</button>
+        </div>
+
+        <section class="pricing-grid">
+
+            <article class="card">
+                <h2>Basic</h2>
+                <p class="description">For beginners</p>
+
+                <div class="price">
+                    $<span class="amount"
+                        data-monthly="9"
+                        data-yearly="90">9</span>
+                    <small class="period">/month</small>
+                </div>
+
+                <ul>
+                    <li>✓ 5 Projects</li>
+                    <li>✓ 10 GB Storage</li>
+                    <li>✓ Basic Support</li>
+                </ul>
+
+                <button class="select-btn">Choose Basic</button>
+            </article>
+
+            <article class="card popular">
+                <div class="badge">Popular</div>
+
+                <h2>Pro</h2>
+                <p class="description">For growing teams</p>
+
+                <div class="price">
+                    $<span class="amount"
+                        data-monthly="19"
+                        data-yearly="190">19</span>
+                    <small class="period">/month</small>
+                </div>
+
+                <ul>
+                    <li>✓ 20 Projects</li>
+                    <li>✓ 50 GB Storage</li>
+                    <li>✓ Priority Support</li>
+                </ul>
+
+                <button class="select-btn">Choose Pro</button>
+            </article>
+
+            <article class="card">
+                <div class="badge value">Best Value</div>
+
+                <h2>Premium</h2>
+                <p class="description">For professionals</p>
+
+                <div class="price">
+                    $<span class="amount"
+                        data-monthly="39"
+                        data-yearly="390">39</span>
+                    <small class="period">/month</small>
+                </div>
+
+                <ul>
+                    <li>✓ Unlimited Projects</li>
+                    <li>✓ 200 GB Storage</li>
+                    <li>✓ 24/7 Support</li>
+                </ul>
+
+                <button class="select-btn">Choose Premium</button>
+            </article>
+
+        </section>
+
+        <p id="message" role="status"></p>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
